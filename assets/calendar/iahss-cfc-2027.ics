@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IAHSS Central Florida Chapter//Events 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IAHSS Central Florida 2027
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:event-march-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART:20270303T170000Z
+DTEND:20270303T180000Z
+SUMMARY:March Chapter Meeting
+LOCATION:Virtual only
+DESCRIPTION:Topic and speaker to be announced.\n12:00–1:00 PM ET · Virtu
+ al only\nCurrent details: https://www.iahss-cfc.org/event-march-2027.html
+URL:https://www.iahss-cfc.org/event-march-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-may-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART:20270514T153000Z
+DTEND:20270514T170000Z
+SUMMARY:May Chapter Meeting
+LOCATION:In person — venue TBD
+DESCRIPTION:Topic\, speaker and location to be announced.\n11:30 AM–1:00 
+ PM ET · In person\nCurrent details: https://www.iahss-cfc.org/event-may-2
+ 027.html
+URL:https://www.iahss-cfc.org/event-may-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-ace-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+TRANSP:TRANSPARENT
+SUMMARY:59th IAHSS Annual Conference & Exhibition
+LOCATION:JW Marriott Tampa Water Street\; in person and virtual
+DESCRIPTION:National IAHSS returns to Tampa for three days of education\, n
+ etworking and industry connection\, with in-person and virtual participati
+ on.\nJune 7–9\, 2027 · JW Marriott Tampa Water Street\nCurrent details:
+  https://www.iahss-cfc.org/event-ace-2027.html
+URL:https://www.iahss-cfc.org/event-ace-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-august-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART:20270805T160000Z
+DTEND:20270805T170000Z
+SUMMARY:August Chapter Meeting
+LOCATION:Virtual only
+DESCRIPTION:Topic and speaker to be announced.\n12:00–1:00 PM ET · Virtu
+ al only\nCurrent details: https://www.iahss-cfc.org/event-august-2027.html
+URL:https://www.iahss-cfc.org/event-august-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-fall-summit-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+TRANSP:TRANSPARENT
+SUMMARY:IAHSS Florida Sunshine Summit
+LOCATION:Orlando\, Florida — venue TBD
+DESCRIPTION:Topics\, speakers and venue to be announced.\nNovember 12\, 202
+ 7 · Orlando\, FL · Venue TBD\nTime TBD\; all-day placeholder.\nCurrent d
+ etails: https://www.iahss-cfc.org/event-fall-summit-2027.html
+URL:https://www.iahss-cfc.org/event-fall-summit-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-holiday-2027@iahss-cfc.org
+DTSTAMP:20261215T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+TRANSP:TRANSPARENT
+SUMMARY:19th Annual Chapter Holiday Party & Luncheon
+LOCATION:Columbia Restaurant\, 2117 E 7th Avenue\, Tampa\, FL 33605
+DESCRIPTION:Annual celebration and awards program. Nomination details will 
+ be announced.\nDecember 3\, 2027 · Columbia Restaurant\, Ybor City\nTime 
+ TBD\; all-day placeholder.\nCurrent details: https://www.iahss-cfc.org/eve
+ nt-holiday-2027.html
+URL:https://www.iahss-cfc.org/event-holiday-2027.html
+END:VEVENT
+END:VCALENDAR
