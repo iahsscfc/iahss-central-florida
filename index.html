@@ -71,56 +71,13 @@
     </section>
     <section class="events-list container section-pad" aria-labelledby="events-title">
       <div class="section-heading reveal">
-        <p class="eyebrow">2026–2027 calendar</p>
-        <h2 id="events-title">Chapter Meetings & Events</h2>
-        <p>Upcoming and completed chapter events. Select an event for full details, registration or meeting recap.</p>
+        <p class="eyebrow">Chapter calendar</p>
+        <h2 id="events-title">Upcoming Meetings &amp; Events</h2>
+        <p>Explore our next two events and visit the full calendar for all upcoming meetings and past event resources.</p>
       </div>
-      <div class="event-grid">
-        <a class="event-card reveal" href="event-march-2027.html" data-event-date="2027-03-03">
-          <div class="event-date"><strong>03</strong><span>Mar</span></div>
-          <div><span class="event-status">Upcoming</span><h3>March Chapter Meeting</h3><p>Topic and speaker to be announced.</p><b>12:00–1:00 PM ET · Virtual only</b></div>
-        </a>
-        <a class="event-card reveal" href="event-may-2027.html" data-event-date="2027-05-14">
-          <div class="event-date"><strong>14</strong><span>May</span></div>
-          <div><span class="event-status">Upcoming</span><h3>May Chapter Meeting</h3><p>Topic, speaker and location to be announced.</p><b>11:30 AM–1:00 PM ET · In person</b></div>
-        </a>
-        <a class="event-card reveal" href="event-holiday-2026.html" data-event-date="2026-12-04">
-          <div class="event-date"><strong>04</strong><span>Dec</span></div>
-          <div><span class="event-status past">Completed</span><h3>18th Annual Chapter Holiday Party & Luncheon</h3><p>View the event recap, photos, and 2026 award recipients.</p><b>11:30 AM–2:00 PM · Ybor City, Tampa</b></div>
-        </a>
-        <a class="event-card reveal" href="event-fall-summit-2026.html" data-event-date="2026-11-12">
-          <div class="event-date"><strong>12</strong><span>Nov</span></div>
-          <div><span class="event-status past">Completed</span><h3>Second Annual IAHSS Florida Summit</h3><p>Review the completed Summit and its event resources.</p><b>7:00 AM–4:00 PM · Embassy Suites Tampa Downtown</b></div>
-        </a>
-        <a class="event-card reveal" href="event-fbi-cisa-workshop-2026.html" data-event-date="2026-09-24">
-          <div class="event-date"><strong>24</strong><span>Sep</span></div>
-          <div><span class="event-status past">Completed</span><h3>FBI/CISA Tampa Bay Region Healthcare Security Workshop</h3><p>Regional workshop for healthcare security, law enforcement, emergency management and public safety partners.</p><b>8:00 AM–4:00 PM · Tampa General Hospital / USF PDI</b></div>
-        </a>
-        <a class="event-card reveal" href="event-august-2026.html" data-event-date="2026-08-18">
-          <div class="event-date"><strong>18</strong><span>Aug</span></div>
-          <div><span class="event-status past">Completed</span><h3>August Chapter Meeting Featuring Axon MetaCoach</h3><p>AI-powered immersive training for communication and operational readiness. Photos and recap available.</p><b>11:30 AM–1:00 PM · Brandon Regional Hospital</b></div>
-        </a>
-        <a class="event-card reveal" href="event-june-2026.html" data-event-date="2026-06-11">
-          <div class="event-date"><strong>11</strong><span>Jun</span></div>
-          <div><span class="event-status past">Completed</span><h3>Quarterly Meeting: Emergency Management Program Assessment</h3><p>Virtual webinar with Gloria Graham, CPP, CHPA.</p><b>11:30 AM–1:00 PM · Microsoft Teams</b></div>
-        </a>
-        <a class="event-card reveal" href="event-ace-2027.html" data-event-date="2027-06-07">
-          <div class="event-date"><strong>07</strong><span>Jun</span></div>
-          <div><span class="event-status">Save the date</span><h3>59th IAHSS Annual Conference &amp; Exhibition</h3><p>National IAHSS returns to Tampa for three days of education, networking and industry connection.</p><b>June 7–9, 2027 · JW Marriott Tampa Water Street</b></div>
-        </a>
-        <a class="event-card reveal" href="event-august-2027.html" data-event-date="2027-08-05">
-          <div class="event-date"><strong>05</strong><span>Aug</span></div>
-          <div><span class="event-status">Upcoming</span><h3>August Chapter Meeting</h3><p>Topic and speaker to be announced.</p><b>12:00–1:00 PM ET · Virtual only</b></div>
-        </a>
-        <a class="event-card reveal" href="event-fall-summit-2027.html" data-event-date="2027-11-12">
-          <div class="event-date"><strong>12</strong><span>Nov</span></div>
-          <div><span class="event-status">Save the date</span><h3>Third Annual IAHSS Florida Sunshine Summit</h3><p>Topics, speakers and venue to be announced.</p><b>November 12, 2027 · Orlando, FL · Venue TBD</b></div>
-        </a>
-      <a class="event-card reveal" href="event-holiday-2027.html" data-event-date="2027-12-03">
-        <div class="event-date"><strong>03</strong><span>Dec</span></div>
-        <div><span class="event-status">Save the date · 2027</span><h3>19th Annual Chapter Holiday Party &amp; Luncheon</h3><p>Annual celebration and awards program. Nomination details will be announced.</p><b>December 3, 2027 · Columbia Restaurant, Ybor City</b></div>
-      </a>
-      </div>
+      <div class="event-grid" id="home-upcoming-events" aria-live="polite"></div>
+      <p id="home-events-message" role="status">View the full events calendar for the latest meeting information.</p>
+      <div class="button-row"><a class="button" href="events.html">View all events &amp; past meetings →</a></div>
     </section>
     <section class="pillars container section-pad" aria-label="Chapter priorities">
       <article class="pillar reveal"><div class="icon">⌂</div><div><h3>Education</h3><p>Quarterly meetings, webinars and industry presentations designed to keep professionals informed and prepared.</p></div></article>
@@ -188,25 +145,21 @@
   })();
   </script>
   <script>
-  (function () {
-    const grid = document.querySelector('.events-list .event-grid');
-    if (!grid) return;
-    const today = new Intl.DateTimeFormat('en-CA', {timeZone:'America/New_York', year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    const cards = Array.from(grid.querySelectorAll('.event-card[data-event-date]'));
-    cards.forEach(card => {
-      const past = card.dataset.eventDate < today;
-      const status = card.querySelector('.event-status');
-      if (status && card.dataset.eventDate.length === 10) {
-        status.classList.toggle('past', past);
-        status.textContent = past ? 'Completed' : (card.dataset.eventDate === today ? 'Today' : 'Upcoming');
-      }
-    });
-    cards.sort((a,b) => {
-      const ap = a.dataset.eventDate < today, bp = b.dataset.eventDate < today;
-      if (ap !== bp) return ap ? 1 : -1;
-      return ap ? b.dataset.eventDate.localeCompare(a.dataset.eventDate) : a.dataset.eventDate.localeCompare(b.dataset.eventDate);
-    });
-    cards.forEach(card => grid.appendChild(card));
+  (async function(){
+    const grid=document.getElementById('home-upcoming-events'), message=document.getElementById('home-events-message');
+    if(!grid||!message)return;
+    try{
+      const response=await fetch('events.html',{cache:'no-cache'});
+      if(!response.ok)throw new Error('Events unavailable');
+      const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+      const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+      const cards=Array.from(doc.querySelectorAll('#event-list .event-card[data-event-date]'));
+      if(!cards.length)throw new Error('Calendar unavailable');
+      const next=cards.filter(c=>(c.dataset.eventEnd||c.dataset.eventDate)>=today).sort((a,b)=>a.dataset.eventDate.localeCompare(b.dataset.eventDate)).slice(0,2);
+      next.forEach(c=>{c.classList.remove('reveal');grid.appendChild(document.importNode(c,true));});
+      message.hidden=next.length>0;
+      if(!next.length)message.textContent='New chapter events will be announced on the full calendar.';
+    }catch(error){message.textContent='Visit the full events calendar for current meeting information.';}
   })();
   </script>
   <script src="assets/js/site.js"></script>
